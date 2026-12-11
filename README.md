@@ -46,7 +46,6 @@ SEO: per-page metadata, `sitemap.xml`, `robots.txt`, Organization JSON-LD.
 - `public/logo.avif` — official logo
 - `public/banner.avif` — hero banner
 
-Team member photos from the original Hostinger/Zyro site were not recoverable while the live domain was parked; the About page uses initials placeholders until originals are provided.
 
 ## Production
 
